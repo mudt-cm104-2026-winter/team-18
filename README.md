@@ -28,7 +28,8 @@ The entries are kept in memory: after a restart the list is empty again.
 No real names: this repository is public. -->
 
 | GitHub | Role |
-|Pima17|entries and reviews |
+|Pima17|entries and reviews|
+|Anlet-afk|Coding|
 
 ## How we work
 
