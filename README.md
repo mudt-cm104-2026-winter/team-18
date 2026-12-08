@@ -3,7 +3,7 @@
 <!-- Replace the title with your project name. -->
 
 ## What this is
-
+It is an app where users adds item with an amount and sees them in a list
 <!-- One or two sentences: what does your app do, and who is it for?
 Right now it is the example "Things to bring". Replace it with your topic. -->
 
