@@ -28,10 +28,9 @@ templates = Jinja2Templates(directory=HERE / "templates")
 
 @app.get("/")
 def show_list(request: Request):
-    entries = storage.all_entries()
-    entry_count = len(entries)
+    """The start page: the form and all entries."""
     return templates.TemplateResponse(
-        request, "index.html", {"entries": entries, "entry_count": entry_count}
+        request, "index.html", {"entries": storage.all_entries()}
     )
 
 
