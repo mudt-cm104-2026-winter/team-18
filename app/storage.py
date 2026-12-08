@@ -17,10 +17,10 @@ def all_entries():
     return list(_entries)
 
 
-def add_entry(title, amount):
+def add_entry(item, amount):
     """Store a new entry and return it."""
     global _next_id
-    entry = {"id": _next_id, "title": title, "amount": amount}
+    entry = {"id": _next_id, "item": item, "amount": item}
     _entries.append(entry)
     _next_id += 1
     return entry
