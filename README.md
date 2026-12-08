@@ -7,6 +7,24 @@ An app where users add items with an amount and see them in a list.
 
 ## How to run it
 
+### With Docker
+
+Make sure Docker is running, then execute:
+
+```bash
+docker run -d --name things -p 8080:8000 leverian17/team-18:v1
+```
+
+Then open http://localhost:8080 in your browser.
+
+You can also build the image yourself:
+
+```bash
+docker build -t things:dev .
+```
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
