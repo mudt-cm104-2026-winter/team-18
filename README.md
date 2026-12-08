@@ -3,7 +3,7 @@
 <!-- Replace the title with your project name. -->
 
 ## What this is
-
+It's a web-based checklist or packing-list application where users can keep track of things they need to bring somewhere.
 <!-- One or two sentences: what does your app do, and who is it for?
 Right now it is the example "Things to bring". Replace it with your topic. -->
 
