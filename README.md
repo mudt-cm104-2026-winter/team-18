@@ -1,9 +1,8 @@
-# Team project
-ItemTally
+# ItemTally
 
 ## What this is
 
-An app where users adds item with an amount and sees them in a list
+An app where users add items with an amount and see them in a list.
 
 
 ## How to run it
@@ -24,6 +23,7 @@ The entries are kept in memory: after a restart the list is empty again.
 ## Team
 
 | GitHub | Role |
+|---|---|
 |Pima17|entries and reviews|
 |Anlet-afk|Coding|
 
@@ -36,8 +36,6 @@ The entries are kept in memory: after a restart the list is empty again.
 
 - the author merges after the approval
 
-- every pull request adds a line to CHANGELOG.md
-
 - Conflicts are solved on the laptop with `git fetch` and `git merge origin/main`
 
 
@@ -48,3 +46,5 @@ The entries are kept in memory: after a restart the list is empty again.
 ## Use of AI
 
 - 2026-12-08: Claude, used to explain the Git and GitHub steps (issues, branches, pull requests, conflicts), checked by following the steps ourselves and reading the diff in each pull request
+
+- 2026-12-08: Claude, used to suggest the field names `item` and `amount` and the project name, checked by running the app and reading the changed files
