@@ -1,15 +1,10 @@
 # Team project
-
-<!-- Replace the title with your project name. -->
+ItemTally
 
 ## What this is
-<<<<<<< HEAD
-It is an app where users adds item with an amount and sees them in a list
-=======
-It's a web-based checklist or packing-list application where users can keep track of things they need to bring somewhere.
->>>>>>> origin/main
-<!-- One or two sentences: what does your app do, and who is it for?
-Right now it is the example "Things to bring". Replace it with your topic. -->
+
+An app where users adds item with an amount and sees them in a list
+
 
 ## How to run it
 
@@ -28,31 +23,28 @@ The entries are kept in memory: after a restart the list is empty again.
 
 ## Team
 
-<!-- One row per person: GitHub username and what you mainly take care of.
-No real names: this repository is public. -->
-
 | GitHub | Role |
 |Pima17|entries and reviews|
 |Anlet-afk|Coding|
 
 ## How we work
 
-<!-- How your team uses Git. For example:
-- one branch per issue, named after it: `12-add-glossary`
-- every pull request needs one approval from another team member
+
+- one branch per issue, named after it: `12-add-entry-form`
+
+- every pull request has "closes #n" and needs one approval from another team member
+
 - the author merges after the approval
+
 - every pull request adds a line to CHANGELOG.md
--->
+
+- Conflicts are solved on the laptop with `git fetch` and `git merge origin/main`
+
 
 ## Sources
 
-<!-- One entry per source, added on the day you use it:
-- 2026-11-05: <title or link>, used for <what>
--->
+- 2026-12-08: FastAPI documentation, used to understand how the routes and forms work
 
 ## Use of AI
 
-<!-- One entry per use, added on the day you use it:
-- 2026-11-05: <tool>, used for <what>, checked by <how you checked the result>
-"none" is a valid entry.
--->
+- 2026-12-08: Claude, used to explain the Git and GitHub steps (issues, branches, pull requests, conflicts), checked by following the steps ourselves and reading the diff in each pull request
