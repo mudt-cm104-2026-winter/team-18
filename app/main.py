@@ -41,3 +41,9 @@ def add(item: str = Form(...), amount: str = Form(...)):
     storage.add_entry(item=item.strip(), amount=amount.strip())
     # Back to the start page. 303 tells the browser: load it with GET.
     return RedirectResponse("/", status_code=303)
+
+
+@app.get("/health")
+def health():
+    storage.all_entries()
+    return {"status": "ok"}
