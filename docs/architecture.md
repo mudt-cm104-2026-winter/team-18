@@ -21,3 +21,7 @@ The architecture drawing
             v
      postgres_data
      (Named Volume)
+
+![Hand-drawn architecture][def]
+
+[def]: architecture.jpg.jpeg
